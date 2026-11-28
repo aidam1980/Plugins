@@ -99,40 +99,42 @@
       "file": "RDR2/Ace-High.prx",
       "title": "RDR2",
       "author": "Ace-High",
-      "type": "mode_menu",
-      "image": "pngs/RDR2/ace-high.png"
+      "type": "mod_menu",
+      "image": "pngs/RDR2/ace-high.png",
       "qr": {
-            "site": "pngs/QR/site/Ace-High.png",
+            "site": "pngs/QR/site/Ace-High.png"
       }
     },
     {
       "file": "RDR2/Heaven1.00.sprx",
       "title": "RDR2",
       "author": "illusiony",
-      "type": "mode_menu",
+      "type": "mod_menu",
       "qr": {
-        "site": "pngs/QR/site/heaven.png",
+        "site": "pngs/QR/site/heaven.png"
       }
       },
             {
       "file": "RDR2/Heaven1.29.sprx",
       "title": "RDR2",
       "author": "illusiony",
-      "type": "mode_menu",
+      "type": "mod_menu",
       "qr": {
-            "site": "pngs/QR/site/heaven.png",
+            "site": "pngs/QR/site/heaven.png"
       }
       },
          {
       "file": "RDR2/Heaven1.32.sprx",
       "title": "RDR2",
       "author": "illusiony",
-      "type": "mode_menu",
+      "type": "mod_menu",
       "qr": {
-            "site": "pngs/QR/site/heaven.png",
+        "site": "pngs/QR/site/heaven.png"
       }
-      },
-    {
+    }
+  ]
+},
+{
   "id": "goldhen",
   "title": "GoldHEN",
   "image": "pngs/Categories/GoldHEN.png",
