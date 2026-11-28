@@ -1,3 +1,4 @@
+
 {
   "schema_version": 1,
   "categories": [
@@ -22,8 +23,8 @@
           "title": "LSO",
           "description": "Server for playing GTA V online",
           "type": "server",
-          "image": "pngs/GTA V/LSO.png",
           "registration_required": true,
+          "image": "pngs/GTA V/LSO.png",
           "qr": {
             "site": "pngs/QR/site/LSO QR.png",
             "discord": "pngs/QR/discord/LSO.png"
@@ -95,82 +96,82 @@
       "title": "RDR2",
       "image": "pngs/Categories/rdr2.png",
       "items": [
-    {
-      "file": "RDR2/Ace-High.prx",
-      "title": "RDR2",
-      "author": "Ace-High",
-      "type": "mod_menu",
-      "image": "pngs/RDR2/ace-high.png",
-      "qr": {
+        {
+          "file": "RDR2/Ace-High.prx",
+          "title": "Ace-High",
+          "author": "Ace-High",
+          "type": "mod_menu",
+          "image": "pngs/RDR2/ace-high.png",
+          "qr": {
             "site": "pngs/QR/site/Ace-High.png"
-      }
-    },
-    {
-      "file": "RDR2/Heaven1.00.sprx",
-      "title": "RDR2",
-      "author": "illusiony",
-      "type": "mod_menu",
-      "qr": {
-        "site": "pngs/QR/site/heaven.png"
-      }
-      },
-            {
-      "file": "RDR2/Heaven1.29.sprx",
-      "title": "RDR2",
-      "author": "illusiony",
-      "type": "mod_menu",
-      "qr": {
+          }
+        },
+        {
+          "file": "RDR2/Heaven1.00.sprx",
+          "title": "Heaven 1.00",
+          "author": "illusiony",
+          "type": "mod_menu",
+          "qr": {
             "site": "pngs/QR/site/heaven.png"
-      }
-      },
-         {
-      "file": "RDR2/Heaven1.32.sprx",
-      "title": "RDR2",
-      "author": "illusiony",
-      "type": "mod_menu",
-      "qr": {
-        "site": "pngs/QR/site/heaven.png"
-      }
-    }
-  ]
-},
-{
-  "id": "goldhen",
-  "title": "GoldHEN",
-  "image": "pngs/Categories/GoldHEN.png",
-  "items": [
-    {
-      "file": "GoldHEN/afr.prx",
-      "title": "AFR",
-      "author": "SiSTR0&jocover",
-      "type": "plugin",
-      "image": "pngs/GoldHEN/afr.png"
+          }
+        },
+        {
+          "file": "RDR2/Heaven1.29.sprx",
+          "title": "Heaven 1.29",
+          "author": "illusiony",
+          "type": "mod_menu",
+          "qr": {
+            "site": "pngs/QR/site/heaven.png"
+          }
+        },
+        {
+          "file": "RDR2/Heaven1.32.sprx",
+          "title": "Heaven 1.32",
+          "author": "illusiony",
+          "type": "mod_menu",
+          "qr": {
+            "site": "pngs/QR/site/heaven.png"
+          }
+        }
+      ]
     },
     {
-      "file": "GoldHEN/game_patch.prx",
-      "title": "Game Patch",
-      "author": "illusion",
-      "type": "plugin",
-      "image": "pngs/GoldHEN/game_patch.png"
-    }
-  ]
+      "id": "goldhen",
+      "title": "GoldHEN",
+      "image": "pngs/Categories/GoldHEN.png",
+      "items": [
+        {
+          "file": "GoldHEN/afr.prx",
+          "title": "AFR",
+          "author": "SiSTR0&jocover",
+          "type": "plugin",
+          "image": "pngs/GoldHEN/afr.png"
+        },
+        {
+          "file": "GoldHEN/game_patch.prx",
+          "title": "Game Patch",
+          "author": "illusion",
+          "type": "plugin",
+          "image": "pngs/GoldHEN/game_patch.png"
+        }
+      ]
     },
     {
       "id": "mods",
       "title": "MODS",
       "image": "pngs/Categories/mods.png",
       "items": [
-    {
-        "file": "MODS/gnmscale_plugin.prx",
+        {
+          "file": "MODS/gnmscale_plugin.prx",
           "title": "GnmScale",
           "author": "theobscureking",
-          "description": "neural upscaleing and farme generator.",
+          "description": "Neural upscaling and frame generation.",
           "type": "mod",
           "image": "pngs/MODS/gnmscale_plugin.png",
           "qr": {
             "discord": "pngs/QR/discord/gnmscale_plugin.png"
           }
-    },
+        },
         {
           "file": "MODS/DeadOps.sprx",
           "title": "DeadOps",
