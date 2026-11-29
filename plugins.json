@@ -132,7 +132,14 @@
           "qr": {
             "site": "pngs/QR/site/heaven.png"
           }
-        }
+        },
+        {
+          "file": "RDR2/Sheriff-132.prx",
+          "title": "Heaven 1.32",
+          "author": "test",
+          "type": "mod_menu",
+        },
+       }
       ]
     },
     {
