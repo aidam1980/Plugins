@@ -91,56 +91,57 @@
         }
       ]
     },
+    
+{
+  "id": "RDR2",
+  "title": "RDR2",
+  "image": "pngs/Categories/rdr2.png",
+  "items": [
     {
-      "id": "RDR2",
-      "title": "RDR2",
-      "image": "pngs/Categories/rdr2.png",
-      "items": [
-        {
-          "file": "RDR2/Ace-High.prx",
-          "title": "Ace-High",
-          "author": "Ace-High",
-          "type": "mod_menu",
-          "image": "pngs/RDR2/ace-high.png",
-          "qr": {
-            "site": "pngs/QR/site/Ace-High.png"
-          }
-        },
-        {
-          "file": "RDR2/Heaven1.00.sprx",
-          "title": "Heaven 1.00",
-          "author": "illusiony",
-          "type": "mod_menu",
-          "qr": {
-            "site": "pngs/QR/site/heaven.png"
-          }
-        },
-        {
-          "file": "RDR2/Heaven1.29.sprx",
-          "title": "Heaven 1.29",
-          "author": "illusiony",
-          "type": "mod_menu",
-          "qr": {
-            "site": "pngs/QR/site/heaven.png"
-          }
-        },
-        {
-          "file": "RDR2/Heaven1.32.sprx",
-          "title": "Heaven 1.32",
-          "author": "illusiony",
-          "type": "mod_menu",
-          "qr": {
-            "site": "pngs/QR/site/heaven.png"
-          }
-        },
-        {
-          "file": "RDR2/Sheriff-132.prx",
-          "title": "Heaven 1.32",
-          "author": "test",
-          "type": "mod_menu",
-        },
-       }
-      ]
+      "file": "RDR2/Ace-High.prx",
+      "title": "Ace-High",
+      "author": "Ace-High",
+      "type": "mod_menu",
+      "image": "pngs/RDR2/ace-high.png",
+      "qr": {
+        "site": "pngs/QR/site/Ace-High.png"
+      }
+    },
+    {
+      "file": "RDR2/Heaven1.00.sprx",
+      "title": "Heaven 1.00",
+      "author": "illusiony",
+      "type": "mod_menu",
+      "qr": {
+        "site": "pngs/QR/site/heaven.png"
+      }
+    },
+    {
+      "file": "RDR2/Heaven1.29.sprx",
+      "title": "Heaven 1.29",
+      "author": "illusiony",
+      "type": "mod_menu",
+      "qr": {
+        "site": "pngs/QR/site/heaven.png"
+      }
+    },
+    {
+      "file": "RDR2/Heaven1.32.sprx",
+      "title": "Heaven 1.32",
+      "author": "illusiony",
+      "type": "mod_menu",
+      "qr": {
+        "site": "pngs/QR/site/heaven.png"
+      }
+    },
+    {
+      "file": "RDR2/Sheriff-132.prx",
+      "title": "Sheriff 1.32",
+      "author": "test",
+      "type": "mod_menu"
+    }
+  ]
+},
     },
     {
       "id": "goldhen",
